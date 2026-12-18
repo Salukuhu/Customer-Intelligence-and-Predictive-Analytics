@@ -1,0 +1,4 @@
+Contract,Total_Customers,Churned_Customers,Churn_Rate
+Month-to-month,773,329,42.56
+One year,300,36,12.0
+Two year,336,9,2.68

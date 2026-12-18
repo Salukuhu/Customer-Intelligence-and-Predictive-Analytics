@@ -1,0 +1,11 @@
+Feature,Importance
+num__PageValues,0.7337124199527804
+num__BounceRates,0.06999606397817643
+num__ProductRelated_Duration,0.05203387978925103
+cat__Month_Nov,0.042665564229128705
+num__Administrative,0.02559310571801576
+num__Administrative_Duration,0.021566381623454124
+num__ProductRelated,0.015148906149701808
+num__ExitRates,0.013213030255423768
+cat__Month_Mar,0.011172941519384418
+num__Informational_Duration,0.005189720316608171

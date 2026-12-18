@@ -1,0 +1,11 @@
+Feature,Importance
+cat__Contract_Month-to-month,0.6991226113193078
+cat__InternetService_Fiber optic,0.12409081437640691
+num__tenure,0.10371294272353751
+num__MonthlyCharges,0.0422235699152578
+cat__Contract_Two year,0.01623627896114028
+cat__OnlineSecurity_No,0.014613782704349886
+cat__Contract_One year,0.0
+cat__StreamingTV_No,0.0
+cat__StreamingTV_No internet service,0.0
+cat__StreamingTV_Yes,0.0

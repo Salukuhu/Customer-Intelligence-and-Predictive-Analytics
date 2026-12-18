@@ -124,6 +124,12 @@ The models are evaluated using:
 
 \- Confusion Matrix
 
+#### **Model Results**
+
+- Churn Accuracy: 74.59%
+- Churn Precision: 51.40%
+- Churn Recall: 78.34%
+- Churn F1 Score: 62.08%
 
 
 #### **Business Intelligence**

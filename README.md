@@ -159,4 +159,20 @@ Saloni Behera
 B.Tech Biotechnology | Data Analytics \& Machine Learning
 
 
+## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](01_Executive_Overview.png)
+
+### 2. Customer Churn Analysis
+![Customer Churn](02_Customer_Churn.png)
+
+### 3. Purchase Behaviour Analysis
+![Purchase Analysis](03_Purchase_Analysis.png)
+
+### 4. Model Performance
+![Model Performance](04_Model_Performance.png)
+
+
+
 
